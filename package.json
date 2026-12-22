@@ -1,0 +1,39 @@
+{
+  "name": "redactpipe",
+  "version": "0.1.0",
+  "description": "Replaces secrets and personal data with placeholders before you paste text into an AI, and puts them back into the answer.",
+  "type": "module",
+  "bin": {
+    "redactpipe": "bin/redactpipe.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "redact",
+    "pii",
+    "secrets",
+    "anonymize",
+    "privacy",
+    "llm",
+    "ai",
+    "prompt",
+    "chatgpt",
+    "claude",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/redactpipe.git"
+  }
+}
